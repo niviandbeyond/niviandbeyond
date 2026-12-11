@@ -10,7 +10,7 @@
 <br/>
 
 <a href="https://www.youtube.com/@niviandbeyond"><img src="https://img.shields.io/badge/YouTube-@niviandbeyond-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-<a href="https://niviandbeyond.github.io"><img src="https://img.shields.io/badge/Website-Terminal%20Home-0D1117?style=for-the-badge&logo=gnometerminal&logoColor=7CFFB2"/></a>
+<a href="https://niviandbeyond.github.io"><img src="https://img.shields.io/badge/Play-Tech%20City%20Academy-FFCC33?style=for-the-badge&logo=steamdeck&logoColor=black"/></a>
 <img src="https://komarev.com/ghpvc/?username=niviandbeyond&style=for-the-badge&color=2c5364&label=VISITORS"/>
 
 </div>
